@@ -69,3 +69,4 @@ tar -czvf "$backupFileName" "${toBackup[@]}"
 mv "$backupFileName" "$destAbsPath"
 
 # Congratulations! You completed the final project for this course!
+#   00110001
